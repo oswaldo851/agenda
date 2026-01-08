@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#2196F3"
+    tools:context=".MainActivity">
+
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:gravity="center"
+            android:text="Bienvenido a Tu Blog De Notas"
+            android:fontFamily="@font/black_bones"
+            android:textSize="23dp"
+            android:textStyle="bold"
+            android:textColor="#FFEB3B"
+            />
+
+        <ImageView
+            android:id="@+id/Imageview"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:contentDescription="@string/app_name"
+            android:src="@drawable/portada" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:gravity="center"
+            android:text="¿Qué deseas realizar?"
+            android:fontFamily="@font/black_bones"
+            android:textStyle="bold"
+            android:textSize="25dp"
+            android:textColor="#FFEB3B"
+            />
+
+
+        <Button
+            android:id="@+id/btnRegist"
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            android:background="#828282"
+            android:gravity="center"
+            android:onClick="Registrarse"
+            android:text="@string/btnReg"
+            android:textColor="#FFFFFF"
+            android:textSize="20dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="20dp"
+            android:text="O"
+            android:gravity="center"/>
+
+        <Button
+            android:id="@+id/btn3Registre"
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            android:background="#828282"
+            android:gravity="center"
+            android:onClick="Inici"
+            android:text="@string/btnInic"
+            android:textColor="#FFFFFF"
+            android:textSize="20dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="20dp"
+            android:text="O"
+            android:gravity="center"/>
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            android:background="#828282"
+            android:gravity="center"
+            android:onClick="Salir"
+            android:text="@string/btnSalir"
+            android:textColor="#FFFFFF"
+            android:textSize="20dp"
+            android:textStyle="bold"
+            />
+
+    </TableLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
